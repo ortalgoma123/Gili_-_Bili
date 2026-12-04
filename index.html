@@ -179,6 +179,10 @@ a.kit:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,50,70,.14
 @media (max-width:480px){.pick{--pmw:68px;--prw:3.9rem;gap:.4rem .6rem;padding:.8rem .8rem}.pm{width:68px;height:68px}.pk-t small{font-size:.8rem;line-height:1.3}}
 .pick .pk-t{min-width:0}
 .pk-t b .l2{display:inline-block;position:relative;top:-4px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}}
+.gallery .pm{width:100%;height:auto;aspect-ratio:3/4;border-radius:16px;background-size:cover;background-position:center}
+
 .pick .pk-p{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15;white-space:nowrap}
 .pick .pk-p .was{margin:0;font-size:.8rem}
 .pick .stepper{grid-column:2 / -1;justify-self:start}
@@ -359,6 +363,11 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
       <div class="step"><h3>מקימים</h3><p>מקימים את אוהל הסרטים בין שני עצים בכ־10 דקות, הופכים את השולחן המתקפל שלכם לשולחן פיקניק נמוך, מסדרים את מתחם החגיגה ומחביאים את הרמזים למשחק חפש את המטמון.</p><img src="assets/table-cartons.jpg" alt="שולחן מתקפל על שני קרטונים נמוכים" style="width:100%;height:auto;margin-top:.8rem;border-radius:14px;display:block" loading="lazy"></div>
       <div class="step"><h3>חוגגים</h3><p>הילדים מקשטים את היצירות האישיות שלהם, יוצאים להרפתקה בעקבות הרמזים, ואם בחרת להוסיף פיניאטה – מסיימים את הפעילות בהפתעה מתוקה. ואת? נהנית מהחגיגה יחד איתם.</p></div>
     </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="sec-head"><h2>מהחגיגות שלנו</h2></div>
+    <div class="gallery"><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-1.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-2.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-3.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-4.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-5.jpg)"></span><span class="pm" role="img" aria-label="אוהל סרטים עם שולחן נמוך וכריות" style="background-image:url(assets/fairy-tent.jpg)"></span></div>
   </section>
 
   <section class="sec" id="plans">
