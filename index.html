@@ -320,7 +320,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
       <h1 style="margin-top:.6rem">יום הולדת שלם בקופסה אחת</h1>
       <p class="lead">אוהל סרטים, ערכת יצירה אישית לכל ילדה, משחק חפש את המטמון ופיניאטה. את מארחת, והכול כבר מוכן.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#plans">כמה זה עולה?</a>
+        <a class="btn btn-primary" href="#kits">לבחירת ערכה</a>
         <a class="btn btn-ghost" href="#how">איך זה עובד</a>
       </div>
     </div>
@@ -331,7 +331,6 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
       <h2>בחרי נושא</h2>
       
     </div>
-    <div class="chips" role="group" aria-label="סינון לפי גיל"><span class="chips-l">לפי גיל:</span><button type="button" class="on" data-age="all">הכל</button><button type="button" data-age="5-6"><bdi dir="ltr">5-6</bdi></button><button type="button" data-age="7-8"><bdi dir="ltr">7-8</bdi></button><button type="button" data-age="9-11"><bdi dir="ltr">9-11</bdi></button></div>
     <div class="kits">
       <a class="kit" href="#fairies" data-ages="5-6">
         <div class="kit-photo" data-hv style="background-image:url(assets/fairies-girls.jpg);background-position:42% center;--hv:url(assets/craft-wings.jpg)"></div>
@@ -374,16 +373,6 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
     <div class="gcar">
       <div class="gcar-track"><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-1.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-2.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-3.jpg)"></span><span class="pm" role="img" aria-label="חגיגת יום הולדת עם אוהל סרטים" style="background-image:url(assets/gal-5.jpg)"></span><span class="pm" role="img" aria-label="אוהל סרטים עם שולחן יצירה בגינה" style="background-image:url(assets/gal-6.jpg)"></span></div>
       <button class="car-nav car-prev" type="button" aria-label="הקודם">‹</button><button class="car-nav car-next" type="button" aria-label="הבא">›</button>
-    </div>
-  </section>
-
-  <section class="sec" id="plans">
-    <div class="sec-head"><h2>מחירון</h2><p>כל פריט בנפרד. בוחרים רק מה שצריך.</p></div>
-    <div class="pricelist">
-      <div class="row"><div><h3>אוהל סרטים +<br>מפה תואמת</h3><p>הקמה קלה ומהירה בין שני עצים</p></div><div class="price"><s class="was">₪220</s> ₪195</div></div>
-      <div class="row"><div><h3>ערכת יצירה אישית</h3><p>המחיר לילדה משתנה בין הערכות</p></div><div class="price" style="font-size:1.05rem">לפי ערכה</div></div>
-      <div class="row"><div><h3>משחק חפש את המטמון</h3><p>10 מעטפות עם משימות ורמזים</p></div><div class="price">₪65</div></div>
-      <div class="row"><div><h3>פיניאטה</h3><p>בתיאום מראש ובכפוף לזמינות</p></div><div class="price"><s class="was">₪180</s> ₪165</div></div>
     </div>
   </section>
 
@@ -652,7 +641,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
 <script>
 (function(){
   var views={home:'v-home',fairies:'v-fairies',princess:'v-princess',kpop:'v-kpop',unicorn:'v-unicorn',stitch:'v-stitch'};
-  var anchors={kits:1,how:1,plans:1,faq:1,contact:1};
+  var anchors={kits:1,how:1,faq:1,contact:1};
   function show(){
     var h=(location.hash||'').replace('#','');
     var v=views[h]?h:'home';
