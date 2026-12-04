@@ -263,9 +263,12 @@ details p{margin-top:.6rem;color:var(--muted)}
 
 /* contact */
 .contact{background:var(--peach);color:#4a1f2f;border-radius:32px;padding:0;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;margin-block:2rem}
-.contact-txt{padding:clamp(1.6rem,4vw,3rem);display:grid;gap:1.2rem;justify-items:start;align-content:center}
-.contact-img{min-height:340px;background:url(assets/fairy-tent.jpg) 50% 60%/cover no-repeat}
-@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1;min-height:220px}}
+.contact-txt{padding:clamp(1.3rem,3vw,2.2rem);display:grid;gap:.6rem;justify-items:start;align-content:center}
+.contact-txt p{margin:0}
+.contact .btn{padding:.5rem 1.1rem;font-size:.88rem}
+.contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.contact-img{min-height:260px;background:url(assets/fairy-tent.jpg) 50% 60%/cover no-repeat}
+@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1;min-height:220px}.contact-row{flex-wrap:nowrap;gap:.6rem}.contact .num{font-size:.95rem;white-space:nowrap}.contact-row .btn{white-space:nowrap}.contact-row .btn{padding:.4rem .8rem;font-size:.8rem;min-height:40px}}
 .contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
 .contact .num{font:600 1.15rem var(--body);direction:ltr;unicode-bidi:embed}
 footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
@@ -382,8 +385,8 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
     <h2>יש יום הולדת בקרוב?</h2>
     <p>כתבי לנו ונחזור עם כל הפרטים והזמינות.</p>
     <a class="btn btn-wa" href="https://wa.me/972503344142" target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a>
-    <p class="num">050-3344142</p>
-    <a class="btn btn-ghost" style="border-color:#4a1f2f;color:#4a1f2f" href="https://www.instagram.com/gili_and_bili/" target="_blank" rel="noopener">עקבו אחרינו באינסטגרם</a>
+    <div class="contact-row"><p class="num">050-3344142</p>
+    <a class="btn btn-ghost" style="border-color:#4a1f2f;color:#4a1f2f" href="https://www.instagram.com/gili_and_bili/" target="_blank" rel="noopener">עקבו אחרינו באינסטגרם</a></div>
     </div>
     <div class="contact-img" role="img" aria-label="אוהל סרטים ורוד עם שולחן נמוך וכריות בגינה"></div>
   </section>
