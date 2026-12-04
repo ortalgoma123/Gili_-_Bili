@@ -266,9 +266,10 @@ details p{margin-top:.6rem;color:var(--muted)}
 .contact-txt{padding:clamp(1.3rem,3vw,2.2rem);display:grid;gap:.6rem;justify-items:start;align-content:center}
 .contact-txt p{margin:0}
 .contact .btn{padding:.5rem 1.1rem;font-size:.88rem}
-.contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.contact-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;width:100%;max-width:440px}
+.contact-btns .btn{white-space:nowrap;padding:.5rem .6rem}
 .contact-img{min-height:260px;background:url(assets/contact-tent.jpg) 50% 70%/cover no-repeat}
-@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1;min-height:220px}.contact-row{flex-wrap:nowrap;gap:.6rem}.contact .num{font-size:.95rem;white-space:nowrap}.contact-row .btn{white-space:nowrap}.contact-row .btn{padding:.4rem .8rem;font-size:.8rem;min-height:40px}}
+@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1;min-height:220px}.contact-btns .btn{font-size:.74rem;min-height:40px;padding:.4rem .3rem}}
 .contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
 .contact .num{font:600 1.15rem var(--body);direction:ltr;unicode-bidi:embed}
 footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
@@ -384,9 +385,11 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
     <div class="contact-txt">
     <h2>יש יום הולדת בקרוב?</h2>
     <p>כתבי לנו ונחזור עם כל הפרטים והזמינות.</p>
+    <div class="contact-btns">
     <a class="btn btn-wa" href="https://wa.me/972503344142" target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a>
-    <div class="contact-row"><p class="num">050-3344142</p>
-    <a class="btn btn-ghost" style="border-color:#4a1f2f;color:#4a1f2f" href="https://www.instagram.com/gili_and_bili/" target="_blank" rel="noopener">עקבו אחרינו באינסטגרם</a></div>
+    <a class="btn btn-ghost" style="border-color:#4a1f2f;color:#4a1f2f" href="https://www.instagram.com/gili_and_bili/" target="_blank" rel="noopener">עקבו אחרינו באינסטגרם</a>
+    </div>
+    <p class="num">050-3344142</p>
     </div>
     <div class="contact-img" role="img" aria-label="אוהל סרטים ורוד עם שולחן נמוך וכריות בגינה"></div>
   </section>
