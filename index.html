@@ -1,5 +1,16 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>גילי ובילי</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C12PCTY8H3"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-C12PCTY8H3');
+</script>
+</head>
+<body>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: hero split (looping video | headline), kit chooser cards, one full-width view per kit, then steps, FAQ, contact. Palette is the brand's soft peach, lilac and plum. */
@@ -672,3 +683,26 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
       tm=setTimeout(function(){a.classList.remove('peek');location.hash=a.getAttribute('href')},650)});
     })();
 </script>
+<p style="text-align:center;font-size:.8rem;opacity:.7;margin:.5rem 0 1.5rem">האתר משתמש ב-Google Analytics למדידת כניסות.</p>
+<script>
+(function(){
+  function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+  var names={fairies:'פיות יער',princess:'נסיכות ואבירים',unicorn:'חד קרן',stitch:"סטיץ'",kpop:'קייפופ'};
+  var last='';
+  function view(){var h=(location.hash||'').replace('#','');if(!names[h]||h===last)return;last=h;ev('kit_view',{kit_id:h,kit_name:names[h]})}
+  addEventListener('hashchange',function(){var h=(location.hash||'').replace('#','');if(!names[h])last='';view()});view();
+  document.addEventListener('click',function(e){
+    var t=e.target;if(!t.closest)return;
+    var wa=t.closest('.bwa');
+    if(wa){var b=wa.closest('.build');var kit=b?b.dataset.kit:'';var tot=b&&b.querySelector('.bt')?b.querySelector('.bt').textContent:'';
+      var items=[];if(b)b.querySelectorAll('.pick').forEach(function(p){var q=p.querySelector('output');var on=q?(+q.textContent>0):(p.querySelector('input')&&p.querySelector('input').checked);if(on){var n=p.dataset.name||(p.querySelector('input')&&p.querySelector('input').dataset.name)||'';items.push((q?q.textContent+' x ':'')+n)}});
+      ev('whatsapp_click',{kit_name:kit,cart_total:tot,items:items.join(' | ').slice(0,100),source:'builder'});return}
+    if(t.closest('.contact .btn-wa')){ev('whatsapp_click',{source:'contact'});return}
+    var chip=t.closest('.chips button');if(chip){ev('age_filter',{age:chip.dataset.age});return}
+    var soon=t.closest('.soon-btn');if(soon){ev('notify_me',{item:"ערכת צ'רמס"});return}
+    var card=t.closest('a.kit');if(card){ev('kit_card_click',{kit_id:(card.getAttribute('href')||'').replace('#','')})}
+  },true);
+})();
+</script>
+</body>
+</html>
