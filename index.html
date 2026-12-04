@@ -96,6 +96,8 @@ a.kit:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,50,70,.14
 .kit:active .kit-photo>video,.kit:focus-visible .kit-photo>video{opacity:1}
 .kit-body{padding:1.1rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.35rem}
 .kit-body h3{font-size:1.5rem}
+a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-start:.45rem;font-size:.7em;font-weight:400;color:var(--accent);transition:transform .2s}
+@media (hover:hover){a.kit:hover .kit-body h3::after{transform:translateX(-4px)}}
 .kit-body p{color:var(--muted);font-size:.95rem}
 .kit-go{margin-top:.6rem;font-weight:600;color:var(--accent)}
 .badge{position:absolute;inset-block-start:14px;inset-inline-start:14px;padding:.3rem .8rem;border-radius:999px;font:500 .82rem var(--body);
@@ -298,7 +300,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
   .kit-go{margin-top:.2rem;font-size:.9rem}
   .badge{inset-block-start:10px;inset-inline-start:10px}
 }
-@media (prefers-reduced-motion:reduce){a.kit,a.kit:hover{transition:none;transform:none}}
+@media (prefers-reduced-motion:reduce){a.kit,a.kit:hover{transition:none;transform:none}a.kit .kit-body h3::after,a.kit:hover .kit-body h3::after{transition:none;transform:none}}
 </style>
 
 <div id="app" dir="rtl" lang="he">
