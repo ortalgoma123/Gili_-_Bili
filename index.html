@@ -230,6 +230,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pick .pk-p{grid-column:2;grid-row:2;align-self:end;flex-direction:row;align-items:baseline;gap:.4rem}
 .pick .stepper{grid-column:2;grid-row:2;justify-self:end;align-self:end}
 .pick.qty:not(.mini) .pk-p{min-height:40px;align-items:center}
+.pick:not(.qty) .pk-p{justify-self:end}
 @media (max-width:380px){.pick.qty:not(.mini){--pmw:136px}.pick.qty:not(.mini) .pm{width:136px;height:136px}.pick.qty:not(.mini) .stepper{gap:.3rem}.pick.qty:not(.mini) .stepper button{width:34px;height:34px;font-size:1.2rem}.pick.qty:not(.mini) .stepper output{min-width:1.2rem}.pick.qty:not(.mini) .pk-p{min-height:34px}}
 @media (max-width:370px){.pick.qty:not(.mini){--pmw:122px}.pick.qty:not(.mini) .pm{width:122px;height:122px}}
 @media (max-width:340px){.pick.qty:not(.mini) .pm{grid-row:1 / span 3}.pick.qty:not(.mini){grid-template-rows:1fr auto auto}.pick.qty:not(.mini) .pk-p{grid-row:2;min-height:0;align-self:end}.pick.qty:not(.mini) .stepper{grid-row:3;justify-self:start}}
