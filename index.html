@@ -242,6 +242,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pgroup .pick.mini .pk-t{flex:1;padding:0}.pgroup .pick.mini .pk-t b{font-size:.85rem;font-weight:600}.pgroup .pick.mini .pk-p{position:static;flex:none;font-size:.85rem}
 .pgroup .pick.mini .stepper{position:static;grid-column:auto;grid-row:auto}
 .pgroup .pick.mini .stepper button{width:32px;height:32px;font-size:1.1rem}
+@media (max-width:380px){.pk-t b .wp{display:none}}
 @media (max-width:480px){.pgroup{--pmw:112px;grid-template-columns:var(--pmw) minmax(0,1fr);align-items:start;gap:.6rem .7rem;padding:.7rem}.pgroup .pm{width:var(--pmw);height:auto;min-height:var(--pmw);align-self:stretch}
 .pgroup .pm::after{width:22px;height:22px;font-size:12px;inset-block-end:4px;inset-inline-start:4px}
 .pg-t b{font-size:.95rem}.pg-t small{font-size:.75rem;line-height:1.25}
@@ -637,9 +638,9 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
         <span class="pm" data-detail="שלושה כלי נשק מקרטון לצביעה: פגיון, חרב ישרה וחרב מעוקלת. כולל חומרי יצירה." style="background-image:url(assets/kpop-2.jpg)"></span>
         <div class="pg-list">
           <p class="pg-t"><b>בוחרים יצירה</b><small>קרטון לצביעה, כולל חומרי יצירה</small></p>
-        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של זואי (פגיון)" data-price="18"><span class="pk-t"><b>הנשק של זואי</b></span><span class="pk-p">₪18</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
-        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של רומי (חרב ישרה)" data-price="20"><span class="pk-t"><b>הנשק של רומי</b></span><span class="pk-p">₪20</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
-        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של מירה (חרב מעוקלת)" data-price="20"><span class="pk-t"><b>הנשק של מירה</b></span><span class="pk-p">₪20</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
+        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של זואי (פגיון)" data-price="18"><span class="pk-t"><b><span class="wp">הנשק של </span>זואי</b></span><span class="pk-p">₪18</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
+        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של רומי (חרב ישרה)" data-price="20"><span class="pk-t"><b><span class="wp">הנשק של </span>רומי</b></span><span class="pk-p">₪20</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
+        <div class="pick qty mini" data-name="ערכות יצירה: הנשק של מירה (חרב מעוקלת)" data-price="20"><span class="pk-t"><b><span class="wp">הנשק של </span>מירה</b></span><span class="pk-p">₪20</span><span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
         </div>
       </div>
       <hr class="sep">
