@@ -231,6 +231,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 @media (max-width:370px){.pick.qty:not(.mini){--pmw:122px}.pick.qty:not(.mini) .pm{width:122px;height:122px}}
 @media (max-width:340px){.pick.qty:not(.mini) .pm{grid-row:1 / span 3}.pick.qty:not(.mini){grid-template-rows:1fr auto auto}.pick.qty:not(.mini) .pk-p{grid-row:2;min-height:0;align-self:end}.pick.qty:not(.mini) .stepper{grid-row:3;justify-self:start}}
 .pick{position:relative}
+@media (max-width:480px){.pick:has(.pm>video) .pm{height:auto;min-height:var(--pmw);align-self:stretch}.pick:has(.pm>video) .pm>video{position:absolute;inset:0}.pk-t b:has(.l2){line-height:1.3}.pk-t b .l2{display:inline;top:0}}
 .pick input[type=checkbox]{position:absolute;grid-column:auto;grid-row:auto;top:12px;left:12px;right:auto;margin:0;border-color:var(--accent);background:#fff;box-shadow:none}
 .pgroup{--pmw:225px;display:grid;grid-template-columns:var(--pmw) minmax(0,1fr);gap:.8rem 1rem;align-items:center;background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:.9rem 1.1rem}
 .pgroup .pm{width:var(--pmw);height:auto;min-height:var(--pmw);align-self:stretch}
