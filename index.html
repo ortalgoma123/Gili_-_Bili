@@ -332,6 +332,17 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
   .badge{inset-block-start:10px;inset-inline-start:10px}
 }
 @media (prefers-reduced-motion:reduce){a.kit,a.kit:hover{transition:none;transform:none}a.kit .kit-body h3::after,a.kit:hover .kit-body h3::after{transition:none;transform:none}}
+/*KITBG-START*/
+body:has(.view.on:not(#v-home)){background-attachment:fixed}
+body:has(#v-fairies.on){background-image:linear-gradient(165deg,#FFE9F0 0%,#F1E6FF 55%,#E3F6EC 100%)}
+body:has(#v-unicorn.on){background-image:linear-gradient(165deg,#F0E6FF 0%,#FFE6F3 55%,#E2F0FF 100%)}
+body:has(#v-stitch.on){background-image:linear-gradient(165deg,#E3F0FF 0%,#EEE6FF 55%,#FFE8F1 100%)}
+body:has(#v-princess.on){background-image:linear-gradient(165deg,#FFE6EE 0%,#FFF0DC 55%,#F4E6FF 100%)}
+body:has(#v-kpop.on){background-image:linear-gradient(165deg,#EBE0FF 0%,#FFDFF0 55%,#E0EBFF 100%)}
+body:has(.view.on:not(#v-home)){overflow-x:clip}
+body:has(.view.on:not(#v-home)) .back{background:transparent;box-shadow:none}
+body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset-block:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;background:rgba(255,255,255,.38);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(90,34,51,.08);pointer-events:none}
+/*KITBG-END*/
 </style>
 
 <div id="app" dir="rtl" lang="he">
