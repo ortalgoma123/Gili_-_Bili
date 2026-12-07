@@ -736,7 +736,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
     var lb=document.getElementById('lb'),lbc=document.getElementById('lbc');
     function closeLb(){lb.hidden=true;lbc.innerHTML=''}
     document.addEventListener('click',function(e){
-      var z=e.target.closest('.pm');if(!z)return;
+      var z=e.target.closest('.pm');if(!z){var q=e.target.closest('.pick.qty');if(q&&!e.target.closest('.stepper'))z=q.querySelector('.pm')}if(!z)return;
       e.preventDefault();
       if(z.hasAttribute('data-hv')&&matchMedia('(hover:none)').matches){z.classList.toggle('peek');if(z.classList.contains('peek'))return}
       var v=z.querySelector('video'),dv=z.getAttribute('data-video');
