@@ -157,7 +157,8 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .car-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,250,246,.9);color:var(--fg);font-size:1.6rem;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(90,34,51,.18)}
 .car.one .car-nav,.car.one .car-dots{display:none}
 .car-nav:disabled{opacity:.35;cursor:default}
-.car-prev{right:12px}.car-next{left:12px}
+.car-prev{left:12px}.car-next{right:12px}
+.car-nav{font-size:0}.car-nav::before{font-size:1.6rem;line-height:1;direction:ltr;unicode-bidi:isolate}.car-next::before{content:"›"}.car-prev::before{content:"‹"}
 .car-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
 .car-dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.65);cursor:pointer}
 .car-dots button.on{background:#fff;box-shadow:0 0 0 1px rgba(90,34,51,.25)}
