@@ -150,7 +150,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .kit-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:700;margin-top:0}
 .kit-hero p.lead{margin-top:1rem;color:var(--muted);font-size:1.1rem}
 .car{position:relative;min-width:0;margin-top:-5px}
-.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px}
+.car-track{direction:ltr;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px}
 .car-track::-webkit-scrollbar{display:none}
 .car-track img{flex:0 0 100%;scroll-snap-align:start;border-radius:0}
 .car-track video{flex:0 0 100%;width:100%;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:start;display:block}
@@ -159,7 +159,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .car-nav:disabled{opacity:.35;cursor:default}
 .car-prev{left:12px}.car-next{right:12px}
 .car-nav{font-size:0}.car-nav::before{font-size:1.6rem;line-height:1;direction:ltr;unicode-bidi:isolate}.car-next::before{content:"›"}.car-prev::before{content:"‹"}
-.car-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.car-dots{direction:ltr;position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
 .car-dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.65);cursor:pointer}
 .car-dots button.on{background:#fff;box-shadow:0 0 0 1px rgba(90,34,51,.25)}
 .kit-hero img{width:100%;border-radius:28px;display:block;aspect-ratio:1/1;object-fit:cover}
