@@ -138,6 +138,8 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .cb .soon-btn{margin-top:1.2rem;display:inline-flex;min-height:44px;padding:.6rem 1.2rem;font-size:.95rem}
 .cb-list{margin:1rem 0;padding-inline-start:1.3rem;display:grid;gap:.35rem;max-width:60ch}
 #v-charms .car-track>img,#v-charms .car-track>video{aspect-ratio:3/4}
+#v-charms .car-track>video{object-fit:contain;background:#f3dde6}
+#v-charms .car-track>*{scroll-snap-stop:always}
 .kit-hero .soon-btn{margin-top:1.1rem;align-self:auto;display:inline-flex;min-height:44px;padding:.6rem 1.2rem;font-size:.95rem}
 
 /* kit view */
@@ -154,7 +156,9 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .car-track video{flex:0 0 100%;width:100%;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:start;display:block}
 .car-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,250,246,.9);color:var(--fg);font-size:1.6rem;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(90,34,51,.18)}
 .car.one .car-nav,.car.one .car-dots{display:none}
-.car-prev{right:12px}.car-next{left:12px}
+.car-nav:disabled{opacity:.35;cursor:default}
+.car-prev{left:12px}.car-next{right:12px}
+.car-nav{font-size:0}.car-nav::before{font-size:1.6rem;line-height:1;direction:ltr;unicode-bidi:isolate}.car-next::before{content:"›"}.car-prev::before{content:"‹"}
 .car-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
 .car-dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.65);cursor:pointer}
 .car-dots button.on{background:#fff;box-shadow:0 0 0 1px rgba(90,34,51,.25)}
@@ -409,7 +413,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <div class="kit-body"><h3>קייפופ</h3></div>
       </a>
       <a class="kit soon" href="#charms" data-ages="9-11">
-        <div class="kit-photo" data-hv style="background-image:url(assets/charms-card.jpg);--hv:url(assets/charms-card-hv.jpg)"></div>
+        <div class="kit-photo" data-hv style="background-image:url(assets/charms-card-hv.jpg);--hv:url(assets/charms-card.jpg)"></div>
         <div class="kit-body"><h3>Charm Bar</h3></div>
       </a>
     </div>
@@ -702,15 +706,14 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <img src="assets/charms-2.jpg" alt="מגשי צ'ארמים, חוליות ואותיות לבחירה">
         <img src="assets/charms-1.jpg" alt="קישוט לתיק עם אותיות וצמיד צ'ארמים שהורכבו מחלקי הערכה">
         <video src="assets/charms-tour.mp4" poster="assets/charms-tour-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="מגשי הצ'ארמים, השרשראות והאותיות של הערכה"></video>
-        <img src="assets/charms-3.jpg" alt="כל החלקים של ערכת Charm Bar מסודרים לפני ההרכבה">
       </div>
       <button class="car-nav car-prev" type="button" aria-label="הקודם">‹</button>
       <button class="car-nav car-next" type="button" aria-label="הבא">›</button>
-      <div class="car-dots"><button type="button" aria-label="תמונה 1" class="on"></button><button type="button" aria-label="תמונה 2"></button><button type="button" aria-label="תמונה 3"></button><button type="button" aria-label="תמונה 4"></button></div>
+      <div class="car-dots"><button type="button" aria-label="תמונה 1" class="on"></button><button type="button" aria-label="תמונה 2"></button><button type="button" aria-label="תמונה 3"></button></div>
     </div>
   </section>
   <section class="sec cb">
-    <div class="sec-head"><h2>מה כוללת ערכת ה־<bdi dir="ltr">Charm Bar</bdi>?</h2></div>
+    <div class="sec-head"><h2>מה כוללת הערכה?</h2></div>
     <p>ערכה עשירה ומלאה בסטייל, ליצירת אקססוריז בעיצוב אישי לעד 12 משתתפות (קישוט לתיק וצמיד לכל משתתפת).</p>
     <ul class="cb-list">
       <li>100 צ׳ארמים מגוונים, מוכנים לחיבור</li>
@@ -775,8 +778,10 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 
     document.querySelectorAll('.car').forEach(function(c){var t=c.querySelector('.car-track'),im=t.children,ds=c.querySelectorAll('.car-dots button');
       function cur(){return Math.min(im.length-1,Math.max(0,Math.round(Math.abs(t.scrollLeft)/t.clientWidth)))}
-      function go(i){i=(i+im.length)%im.length;im[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'})}
-      t.addEventListener('scroll',function(){var i=cur();ds.forEach(function(d,k){d.classList.toggle('on',k===i)})},{passive:true});
+      function go(i){i=Math.max(0,Math.min(im.length-1,i));im[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'})}
+      var pv=c.querySelector('.car-prev'),nx=c.querySelector('.car-next');
+      function sync(){var i=cur();ds.forEach(function(d,k){d.classList.toggle('on',k===i)});if(t.clientWidth){pv.disabled=i<=0;nx.disabled=i>=im.length-1}}
+      t.addEventListener('scroll',sync,{passive:true});addEventListener('hashchange',function(){setTimeout(sync,60)});addEventListener('resize',sync);sync();
       ds.forEach(function(d,k){d.addEventListener('click',function(){go(k)})});
       c.querySelector('.car-next').addEventListener('click',function(){go(cur()+1)});
       c.querySelector('.car-prev').addEventListener('click',function(){go(cur()-1)});
