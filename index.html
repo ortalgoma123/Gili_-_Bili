@@ -130,6 +130,8 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .soon-btn{margin-top:.6rem;min-height:34px;padding:.4rem .9rem;font-size:.8rem;align-self:flex-start}
 .kit.soon .kit-photo{background-color:var(--lilac)}
 .soon-note{margin-top:.8rem;color:var(--muted);font-size:.95rem}
+.cb p{max-width:60ch;color:var(--muted)}
+.cb-list{margin:1rem 0;padding-inline-start:1.3rem;display:grid;gap:.35rem;max-width:60ch}
 #v-charms .car-track>img,#v-charms .car-track>video{aspect-ratio:3/4}
 .kit-hero .soon-btn{margin-top:1.1rem;align-self:auto;display:inline-flex;min-height:44px;padding:.6rem 1.2rem;font-size:.95rem}
 
@@ -403,7 +405,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
       </a>
       <a class="kit soon" href="#charms" data-ages="9-11">
         <div class="kit-photo" data-hv style="background-image:url(assets/charms-card.jpg);--hv:url(assets/charms-card-hv.jpg)"></div>
-        <div class="kit-body"><h3>ערכת צ'רמס</h3></div>
+        <div class="kit-body"><h3>Charm Bar</h3></div>
       </a>
     </div>
   </section>
@@ -688,22 +690,37 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
   <a class="back" href="#kits">→ חזרה לכל הערכות</a>
   <section class="kit-hero">
     <div>
-      <h1>ערכת צ'רמס</h1>
-      <p class="lead">כל ילדה מרכיבה לעצמה קישוט לתיק וצמיד: בוחרת צ'ארמים, חרוזים ואותיות, ומחברת הכול בעצמה.</p>
-      <p class="soon-note">ההרכב תלוי במספר המשתתפות, ואם מדובר בערכה או בסדנה. מוזמנות ליצור קשר לפרטים נוספים.</p>
-      <a class="btn btn-primary soon-btn" href="https://wa.me/972503344142?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%95%D7%9C%D7%A9%D7%A8%D7%99%D7%95%D7%9F%20%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%94%D7%A6'%D7%A8%D7%9E%D7%A1" target="_blank" rel="noopener">לפרטים נוספים ושריון ערכה</a>
+      <h1>Charm Bar</h1>
+      <a class="btn btn-primary soon-btn" href="https://wa.me/972503344142?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%95%D7%9C%D7%A9%D7%A8%D7%99%D7%95%D7%9F%20%D7%A2%D7%A8%D7%9B%D7%AA%20Charm%20Bar" target="_blank" rel="noopener">לפרטים נוספים ושריון ערכה</a>
     </div>
     <div class="car">
       <div class="car-track">
         <img src="assets/charms-2.jpg" alt="מגשי צ'ארמים, חוליות ואותיות לבחירה">
         <img src="assets/charms-1.jpg" alt="קישוט לתיק עם אותיות וצמיד צ'ארמים שהורכבו מחלקי הערכה">
         <video src="assets/charms-tour.mp4" poster="assets/charms-tour-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="מגשי הצ'ארמים, השרשראות והאותיות של הערכה"></video>
-        <img src="assets/charms-3.jpg" alt="כל החלקים של ערכת הצ'רמס מסודרים לפני ההרכבה">
+        <img src="assets/charms-3.jpg" alt="כל החלקים של ערכת Charm Bar מסודרים לפני ההרכבה">
       </div>
       <button class="car-nav car-prev" type="button" aria-label="הקודם">‹</button>
       <button class="car-nav car-next" type="button" aria-label="הבא">›</button>
       <div class="car-dots"><button type="button" aria-label="תמונה 1" class="on"></button><button type="button" aria-label="תמונה 2"></button><button type="button" aria-label="תמונה 3"></button><button type="button" aria-label="תמונה 4"></button></div>
     </div>
+  </section>
+  <section class="sec cb">
+    <div class="sec-head"><h2>מה כוללת ערכת ה־<bdi dir="ltr">Charm Bar</bdi>?</h2></div>
+    <p>ערכה עשירה ומלאה בסטייל, ליצירת אקססוריז בעיצוב אישי לעד 12 משתתפות (קישוט לתיק וצמיד לכל משתתפת).</p>
+    <ul class="cb-list">
+      <li>100 צ׳ארמים מגוונים, מוכנים לחיבור</li>
+      <li>מעל 400 חרוזים במגוון צבעים, צורות, אותיות וטקסטורות</li>
+      <li>60 חוליות צבעוניות להרכבת שרשראות</li>
+      <li>12 שרוכים צבעוניים</li>
+      <li>12 סוגרי לב</li>
+      <li>12 שרשראות מתכתיות</li>
+      <li>חוטים להשחלת חרוזים</li>
+      <li>6 סלסלות פלסטיק לסידור והצגת החומרים</li>
+      <li>12 צלחות אישיות ליצירה</li>
+      <li>כרטיסי השראה והוראות הכנה</li>
+    </ul>
+    <p>הכול מגיע במארז אחד, מוכן לפעילות יצירתית שבה כל אחת בוחרת, משלבת ומעצבת אקססוריז בסגנון שלה.</p>
   </section>
 </div>
 
@@ -820,7 +837,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
       ev('whatsapp_click',{kit_name:kit,cart_total:tot,items:items.join(' | ').slice(0,100),source:'builder'});return}
     if(t.closest('.contact .btn-wa')){ev('whatsapp_click',{source:'contact'});return}
     var chip=t.closest('.chips button');if(chip){ev('age_filter',{age:chip.dataset.age});return}
-    var soon=t.closest('.soon-btn');if(soon){ev('notify_me',{item:"ערכת צ'רמס"});return}
+    var soon=t.closest('.soon-btn');if(soon){ev('notify_me',{item:"Charm Bar"});return}
     var card=t.closest('a.kit');if(card){ev('kit_card_click',{kit_id:(card.getAttribute('href')||'').replace('#','')})}
   },true);
 })();
