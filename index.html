@@ -156,6 +156,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .car-track video{flex:0 0 100%;width:100%;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:start;display:block}
 .car-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,250,246,.9);color:var(--fg);font-size:1.6rem;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(90,34,51,.18)}
 .car.one .car-nav,.car.one .car-dots{display:none}
+.car-nav:disabled{opacity:.35;cursor:default}
 .car-prev{right:12px}.car-next{left:12px}
 .car-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
 .car-dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.65);cursor:pointer}
@@ -776,8 +777,10 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 
     document.querySelectorAll('.car').forEach(function(c){var t=c.querySelector('.car-track'),im=t.children,ds=c.querySelectorAll('.car-dots button');
       function cur(){return Math.min(im.length-1,Math.max(0,Math.round(Math.abs(t.scrollLeft)/t.clientWidth)))}
-      function go(i){i=(i+im.length)%im.length;im[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'})}
-      t.addEventListener('scroll',function(){var i=cur();ds.forEach(function(d,k){d.classList.toggle('on',k===i)})},{passive:true});
+      function go(i){i=Math.max(0,Math.min(im.length-1,i));im[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'})}
+      var pv=c.querySelector('.car-prev'),nx=c.querySelector('.car-next');
+      function sync(){var i=cur();ds.forEach(function(d,k){d.classList.toggle('on',k===i)});if(t.clientWidth){pv.disabled=i<=0;nx.disabled=i>=im.length-1}}
+      t.addEventListener('scroll',sync,{passive:true});addEventListener('hashchange',function(){setTimeout(sync,60)});addEventListener('resize',sync);sync();
       ds.forEach(function(d,k){d.addEventListener('click',function(){go(k)})});
       c.querySelector('.car-next').addEventListener('click',function(){go(cur()+1)});
       c.querySelector('.car-prev').addEventListener('click',function(){go(cur()-1)});
