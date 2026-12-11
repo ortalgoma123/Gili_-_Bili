@@ -189,7 +189,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pk-p{font:700 .98rem var(--display);color:var(--fg)}
 .stepper{display:inline-flex;align-items:center;gap:.5rem}
 .stepper button{width:35px;height:35px;border-radius:50%;border:1.5px solid var(--accent);background:transparent;color:var(--accent);font-size:1.15rem;cursor:pointer}
-.stepper output{min-width:1.6rem;text-align:center;font-weight:700}
+.stepper output{min-width:1.6rem;text-align:center;font:700 .98rem var(--display);line-height:1}
 .send-note{color:var(--muted);font-size:.95rem;padding-inline:.2rem}
 .total{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.1rem;font:700 1.3rem var(--display)}
 .total b{color:var(--accent);font-size:1.6rem}
@@ -244,7 +244,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pick .pk-t{grid-column:2;grid-row:1;align-self:start}
 .pick .pk-p{grid-column:2;grid-row:2;align-self:end;flex-direction:row;align-items:baseline;gap:.4rem}
 .pick .stepper{grid-column:2;grid-row:2;justify-self:end;align-self:end}
-.pick.qty:not(.mini) .pk-p{min-height:40px;align-items:center}
+.pick.qty:not(.mini) .pk-p{min-height:35px;align-items:center}
 .pick:not(.qty) .pk-p{justify-self:end}
 @media (max-width:380px){.pick.qty:not(.mini){--pmw:136px}.pick.qty:not(.mini) .pm{width:136px;height:136px}.pick.qty:not(.mini) .stepper{gap:.3rem}.pick.qty:not(.mini) .stepper button{width:30px;height:30px;font-size:1.05rem}.pick.qty:not(.mini) .stepper output{min-width:1.2rem}.pick.qty:not(.mini) .pk-p{min-height:30px}}
 @media (max-width:370px){.pick.qty:not(.mini){--pmw:122px}.pick.qty:not(.mini) .pm{width:122px;height:122px}}
@@ -272,7 +272,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pgroup .pick.mini .stepper{grid-column:2;grid-row:1 / span 2;gap:.25rem}
 .pgroup .pick.mini .stepper button{width:26px;height:26px;font-size:.95rem;padding:0}.pgroup .pick.mini .stepper output{min-width:1.1rem}}
 .pick:has(input[type=checkbox]) .pk-t{padding-inline-end:38px}
-@media (max-width:480px){.pick .stepper button{width:32px;height:32px}.pick .stepper{gap:.35rem}}
+@media (max-width:480px){.pick .stepper button{width:32px;height:32px}.pick .stepper{gap:.35rem}.pick.qty:not(.mini) .pk-p{min-height:32px}}
 .opts{overflow:hidden}
 .opt-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .opt{flex:0 0 88%;scroll-snap-align:start;display:flex;flex-direction:column;border-inline-end:1px solid var(--line)}
