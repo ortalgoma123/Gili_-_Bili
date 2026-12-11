@@ -327,8 +327,6 @@ details p{margin-top:.6rem;color:var(--muted)}
 .contact-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;width:100%;max-width:440px}
 .contact-btns .btn{white-space:nowrap;padding:.5rem .6rem}
 .contact .btn-wa,.bwa{background:#4e5d4e;color:#fff}
-.wa-fab{position:fixed;left:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:50%;background:#65d072;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22)}
-.wa-fab svg{width:28px;height:28px}
 .contact-img{aspect-ratio:3/2;background:url(assets/contact-tent.jpg) center/cover no-repeat}
 @media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1}.contact-btns{grid-template-columns:1fr}.contact-btns .btn{font-size:.82rem;min-height:44px;padding:.4rem .8rem}}
 .contact h2{font-size:clamp(1.35rem,2.6vw,1.8rem);color:#73404f}
@@ -850,13 +848,11 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
       var items=[];if(b)b.querySelectorAll('.pick').forEach(function(p){var q=p.querySelector('output');var on=q?(+q.textContent>0):(p.querySelector('input')&&p.querySelector('input').checked);if(on){var n=p.dataset.name||(p.querySelector('input')&&p.querySelector('input').dataset.name)||'';items.push((q?q.textContent+' x ':'')+n)}});
       ev('whatsapp_click',{kit_name:kit,cart_total:tot,items:items.join(' | ').slice(0,100),source:'builder'});return}
     if(t.closest('.contact .btn-wa')){ev('whatsapp_click',{source:'contact'});return}
-    if(t.closest('.wa-fab')){ev('whatsapp_click',{source:'float'});return}
     var chip=t.closest('.chips button');if(chip){ev('age_filter',{age:chip.dataset.age});return}
     var soon=t.closest('.soon-btn');if(soon){ev('notify_me',{item:"Charm Bar"});return}
     var card=t.closest('a.kit');if(card){ev('kit_card_click',{kit_id:(card.getAttribute('href')||'').replace('#','')})}
   },true);
 })();
 </script>
-<a class="wa-fab" href="https://wa.me/972503344142" target="_blank" rel="noopener" aria-label="שלחי לנו הודעה בוואטסאפ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
 </body>
 </html>
