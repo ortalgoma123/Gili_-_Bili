@@ -84,7 +84,7 @@ a{color:inherit}
 .hero-media .ig svg{width:24px;height:24px}
 .vid{display:block;width:min(100%,340px);aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:var(--peach-soft)}
 .hero-logo{position:absolute;top:50%;left:50%;width:30.2%;height:auto;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 10px 40px rgba(90,34,51,.35)}
-.hero h1{font-size:clamp(1.95rem,4.6vw,3.25rem);font-weight:700}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);font-weight:700}
 .hero .lead,.hero .actions{position:relative;top:-13px}
 .hero .lead{margin-top:1.1rem;font-size:1.15rem;color:var(--muted);max-width:30em}
 .hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:calc(1.8rem - 16px)}
@@ -99,7 +99,7 @@ a{color:inherit}
 .sec.build{padding-top:1.25rem}
 .builder>.sep{border:0;border-top:1px solid rgba(90,34,51,.14);margin:.3rem .4rem;width:auto}
 .build .sec-head{margin-bottom:calc(1.1rem - 28px)}
-.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem)}
 .sec-head p{margin-top:.6rem;color:var(--muted)}
 .kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
 .kit{position:relative;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--surface);
@@ -113,7 +113,7 @@ a.kit:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(120,50,70,.14
 @media (hover:hover){.kit:hover .kit-photo>video{opacity:1}}
 .kit:active .kit-photo>video,.kit:focus-visible .kit-photo>video{opacity:1}
 .kit-body{padding:1.1rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.35rem}
-.kit-body h3{font-size:1.5rem}
+.kit-body h3{font-size:1.3rem}
 a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-start:.45rem;font-size:.7em;font-weight:400;color:inherit;position:relative;top:-1px;transition:transform .2s}
 @media (hover:hover){a.kit:hover .kit-body h3::after{transform:translateX(-4px)}}
 .kit-body p{color:var(--muted);font-size:.95rem}
@@ -147,7 +147,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .view.on{display:block}
 .back{position:sticky;top:0;z-index:20;display:flex;width:100%;background:var(--bg);box-shadow:0 1px 0 rgba(90,34,51,.08);align-items:center;gap:.4rem;padding-block:.8rem;text-decoration:none;color:var(--muted);font-weight:500}
 .kit-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;padding-bottom:2rem}
-.kit-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:700;margin-top:0}
+.kit-hero h1{font-size:clamp(1.75rem,4vw,2.8rem);font-weight:700;margin-top:0}
 .kit-hero p.lead{margin-top:1rem;color:var(--muted);font-size:1.1rem}
 .car{position:relative;min-width:0;margin-top:-5px}
 .car-track{direction:ltr;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px}
@@ -170,14 +170,14 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .item{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .item .ph{aspect-ratio:4/3;background-size:cover;background-position:center;background-color:var(--peach-soft)}
 .item .tx{padding:1rem 1.2rem 1.3rem}
-.item h3{font-size:1.25rem}
+.item h3{font-size:1.1rem}
 .item p{margin-top:.3rem;color:var(--muted);font-size:.95rem}
 .item .tag{display:inline-block;margin-bottom:.4rem;padding:.15rem .7rem;border-radius:999px;background:var(--lilac);color:var(--lilac-ink);font-size:.78rem;font-weight:500}
 .clues video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--peach-soft)}
 .choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;max-width:760px}
 .choice{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .cimg{aspect-ratio:1/1;background-size:cover;background-position:center}
-.ctx{padding:.8rem 1rem 1.1rem}.ctx h3{font-size:1.15rem}.ctx p{margin-top:.2rem;color:var(--muted);font-size:.9rem}
+.ctx{padding:.8rem 1rem 1.1rem}.ctx h3{font-size:1.02rem}.ctx p{margin-top:.2rem;color:var(--muted);font-size:.9rem}
 .per{font:500 .85rem var(--body);color:var(--muted)}
 .incl{margin-top:.1rem}
 .builder{display:grid;gap:.7rem;max-width:760px}
@@ -292,12 +292,12 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pricelist{display:grid;max-width:760px;border:1px solid var(--line);background:var(--surface);border-radius:24px;padding:.4rem 1.5rem}
 .pricelist .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
 .pricelist .row:last-child{border-bottom:0}
-.pricelist h3{font-size:1.1rem}.pricelist p{margin:.15rem 0 0;color:var(--muted);font-size:.93rem}
+.pricelist h3{font-size:.98rem}.pricelist p{margin:.15rem 0 0;color:var(--muted);font-size:.93rem}
 .pricelist .was{font:500 1rem var(--body);color:var(--muted);margin-inline-end:.3rem}
 .pricelist .price{font:700 1.5rem var(--display);color:var(--accent);white-space:nowrap}
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:760px}
 .plan{border:1px solid var(--line);background:var(--surface);border-radius:24px;padding:1.5rem}
-.plan h3{font-size:1.3rem}
+.plan h3{font-size:1.15rem}
 .plan .price{font:700 2.2rem var(--display);color:var(--accent);margin-block:.4rem .8rem}
 .plan ul{margin:0;padding:0;list-style:none;display:grid;gap:.4rem;font-size:.97rem}
 .plan li::before{content:"✓";margin-inline-end:.5rem;color:var(--accent)}
@@ -308,7 +308,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .step{background:var(--peach-soft);border-radius:24px;padding:1.5rem}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;
   background:var(--accent);color:var(--accent-ink);font:700 1.1rem var(--display);margin-bottom:.8rem}
-.step h3{font-size:1.4rem}
+.step h3{font-size:1.22rem}
 .step p{margin-top:.3rem;color:var(--muted)}
 
 /* faq */
@@ -326,9 +326,10 @@ details p{margin-top:.6rem;color:var(--muted)}
 .contact .btn{padding:.5rem 1.1rem;font-size:.88rem}
 .contact-btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;width:100%;max-width:440px}
 .contact-btns .btn{white-space:nowrap;padding:.5rem .6rem}
+.contact .btn-wa,.bwa{background:#4e5d4e;color:#fff}
 .contact-img{aspect-ratio:3/2;background:url(assets/contact-tent.jpg) center/cover no-repeat}
-@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1}.contact-btns .btn{font-size:.74rem;min-height:40px;padding:.4rem .3rem}}
-.contact h2{font-size:clamp(1.35rem,2.6vw,1.8rem);color:#73404f}
+@media(max-width:700px){.contact{grid-template-columns:1fr}.contact-img{order:-1}.contact-btns{grid-template-columns:1fr}.contact-btns .btn{font-size:.82rem;min-height:44px;padding:.4rem .8rem}}
+.contact h2{font-size:clamp(1.2rem,2.3vw,1.6rem);color:#73404f}
 .contact .num{font-weight:600;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
 footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 
@@ -341,7 +342,7 @@ footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem;display:flex;f
   .kits{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
   .kit-photo{aspect-ratio:1/1}
   .kit-body{padding:.7rem .9rem .9rem}
-  .kit-body h3{font-size:1.15rem}
+  .kit-body h3{font-size:1.02rem}
   .kit-go{margin-top:.2rem;font-size:.9rem}
   .badge{inset-block-start:10px;inset-inline-start:10px}
 }
@@ -451,10 +452,11 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 
   <section class="contact" id="contact">
     <div class="contact-txt">
-    <h2>חוגגים בקרוב</h2>
-    <p>מוזמנת ליצור קשר בטלפון <span class="num">050-3344142</span></p>
+    <h2>מוזמנות ליצור קשר</h2>
+    <p>יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+    <p>או בטלפון <span class="num">050-3344142</span></p>
     <div class="contact-btns">
-    <a class="btn btn-wa" href="https://wa.me/972503344142" target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a>
+    <a class="btn btn-wa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     <a class="btn btn-ghost" style="border-color:#73404f;color:#73404f" href="https://www.instagram.com/gili_and_bili/" target="_blank" rel="noopener">עקבו אחרינו באינסטגרם</a>
     </div>
     </div>
@@ -504,8 +506,8 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <span class="pm pm-contain" data-detail="הפיניאטה מגיעה ריקה, עם פתח קטן למילוי בממתקים או בהפתעות לבחירתכם, ועם מקל מקושט." style="background-image:url(assets/pinata.png)"></span>
         <span class="pk-t"><b>פיניאטה</b><small>בתיאום מראש ובכפוף לזמינות</small></span><span class="pk-p"><s class="was">₪180</s> ₪165</span></label>
       <div class="total"><span>סך הכול</span><b class="bt">₪0</b></div>
-      <p class="send-note">השליחה בוואטסאפ היא לא הזמנה. אני חוזרת אלייך כדי לברר מתי יום ההולדת, לבדוק זמינות ולספק עוד פרטים במידת הצורך.</p>
-      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener">להמשך השיחה בוואטסאפ</a>
+      <p class="send-note">יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     </div>
     <div class="tip tip-img"><img src="assets/table-cartons.jpg" alt="שולחן מתקפל ללא רגליים מונח על שני קרטונים נמוכים" loading="lazy"><p><b>מנמיכים את השולחן שכבר יש לכם</b><br>מניחים שולחן מתקפל ללא הרגליים על שני <br class="mb">קרטונים נמוכים.</p></div>
   </section>
@@ -548,8 +550,8 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <span class="pm" data-detail="הפיניאטה מגיעה ריקה עם פתח קטן למילוי בממתקים או בהפתעות לבחירתכם."><video src="assets/pinata-unicorn.mp4" poster="assets/pinata-unicorn-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video></span>
         <span class="pk-t"><b>פיניאטת חד קרן</b><small>בתיאום מראש ובכפוף לזמינות</small></span><span class="pk-p"><s class="was">₪180</s> ₪165</span></label>
       <div class="total"><span>סך הכול</span><b class="bt">₪0</b></div>
-      <p class="send-note">השליחה בוואטסאפ היא לא הזמנה. אני חוזרת אלייך כדי לברר מתי יום ההולדת, לבדוק זמינות ולספק עוד פרטים במידת הצורך.</p>
-      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener">להמשך השיחה בוואטסאפ</a>
+      <p class="send-note">יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     </div>
     <div class="tip tip-img"><img src="assets/table-cartons.jpg" alt="שולחן מתקפל ללא רגליים מונח על שני קרטונים נמוכים" loading="lazy"><p><b>מנמיכים את השולחן שכבר יש לכם</b><br>מניחים שולחן מתקפל ללא הרגליים על שני <br class="mb">קרטונים נמוכים.</p></div>
   </section>
@@ -591,8 +593,8 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <span class="pm" data-detail="הפיניאטה מגיעה ריקה עם פתח קטן למילוי בממתקים או בהפתעות לבחירתכם." style="background-image:url(assets/stitch-pinata2.jpg);background-position:50% 40%"></span>
         <span class="pk-t"><b>פיניאטה</b><small>בתיאום מראש ובכפוף לזמינות</small></span><span class="pk-p"><s class="was">₪180</s> ₪165</span></label>
       <div class="total"><span>סך הכול</span><b class="bt">₪0</b></div>
-      <p class="send-note">השליחה בוואטסאפ היא לא הזמנה. אני חוזרת אלייך כדי לברר מתי יום ההולדת, לבדוק זמינות ולספק עוד פרטים במידת הצורך.</p>
-      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener">להמשך השיחה בוואטסאפ</a>
+      <p class="send-note">יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     </div>
     <div class="tip tip-img"><img src="assets/table-cartons.jpg" alt="שולחן מתקפל ללא רגליים מונח על שני קרטונים נמוכים" loading="lazy"><p><b>מנמיכים את השולחן שכבר יש לכם</b><br>מניחים שולחן מתקפל ללא הרגליים על שני <br class="mb">קרטונים נמוכים.</p></div>
   </section>
@@ -639,8 +641,8 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <span class="pm" data-detail="הפיניאטה מגיעה ריקה עם פתח קטן למילוי בממתקים או בהפתעות לבחירתכם."><video src="assets/pinata-unicorn.mp4" poster="assets/pinata-unicorn-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video></span>
         <span class="pk-t"><b>פיניאטת חד קרן</b><small>בתיאום מראש ובכפוף לזמינות</small></span><span class="pk-p"><s class="was">₪180</s> ₪165</span></label>
       <div class="total"><span>סך הכול</span><b class="bt">₪0</b></div>
-      <p class="send-note">השליחה בוואטסאפ היא לא הזמנה. אני חוזרת אלייך כדי לברר מתי יום ההולדת, לבדוק זמינות ולספק עוד פרטים במידת הצורך.</p>
-      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener">להמשך השיחה בוואטסאפ</a>
+      <p class="send-note">יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     </div>
     <div class="tip tip-img"><img src="assets/table-cartons.jpg" alt="שולחן מתקפל ללא רגליים מונח על שני קרטונים נמוכים" loading="lazy"><p><b>מנמיכים את השולחן שכבר יש לכם</b><br>מניחים שולחן מתקפל ללא הרגליים על שני <br class="mb">קרטונים נמוכים.</p></div>
   </section>
@@ -688,8 +690,8 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
         <span class="pm" data-detail="הפיניאטה מגיעה ריקה עם פתח קטן למילוי בממתקים או בהפתעות לבחירתכם." style="background-image:url(assets/pinata-star.jpg);background-position:50% 55%"></span>
         <span class="pk-t"><b>פיניאטה</b><small>בתיאום מראש ובכפוף לזמינות</small></span><span class="pk-p"><s class="was">₪180</s> ₪165</span></label>
       <div class="total"><span>סך הכול</span><b class="bt">₪0</b></div>
-      <p class="send-note">השליחה בוואטסאפ היא לא הזמנה. אני חוזרת אלייך כדי לברר מתי יום ההולדת, לבדוק זמינות ולספק עוד פרטים במידת הצורך.</p>
-      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener">להמשך השיחה בוואטסאפ</a>
+      <p class="send-note">יש לכן שאלות? רוצות להזמין ערכה או לשמוע עוד? אנחנו כאן בשבילכן.</p>
+      <a class="btn btn-wa bwa" href="https://wa.me/972503344142" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>שלחי לנו הודעה בוואטסאפ</a>
     </div>
     <div class="tip tip-img"><img src="assets/table-cartons.jpg" alt="שולחן מתקפל ללא רגליים מונח על שני קרטונים נמוכים" loading="lazy"><p><b>מנמיכים את השולחן שכבר יש לכם</b><br>מניחים שולחן מתקפל ללא הרגליים על שני <br class="mb">קרטונים נמוכים.</p></div>
   </section>
