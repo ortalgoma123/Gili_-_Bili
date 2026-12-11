@@ -188,7 +188,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pk-t{display:flex;flex-direction:column;flex:1;min-width:9rem}.pk-t small{color:var(--muted);font-size:.85rem}
 .pk-p{font:700 .98rem var(--display);color:var(--fg)}
 .stepper{display:inline-flex;align-items:center;gap:.5rem}
-.stepper button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--accent);background:transparent;color:var(--accent);font-size:1.3rem;cursor:pointer}
+.stepper button{width:35px;height:35px;border-radius:50%;border:1.5px solid var(--accent);background:transparent;color:var(--accent);font-size:1.15rem;cursor:pointer}
 .stepper output{min-width:1.6rem;text-align:center;font-weight:700}
 .send-note{color:var(--muted);font-size:.95rem;padding-inline:.2rem}
 .total{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.1rem;font:700 1.3rem var(--display)}
@@ -246,7 +246,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pick .stepper{grid-column:2;grid-row:2;justify-self:end;align-self:end}
 .pick.qty:not(.mini) .pk-p{min-height:40px;align-items:center}
 .pick:not(.qty) .pk-p{justify-self:end}
-@media (max-width:380px){.pick.qty:not(.mini){--pmw:136px}.pick.qty:not(.mini) .pm{width:136px;height:136px}.pick.qty:not(.mini) .stepper{gap:.3rem}.pick.qty:not(.mini) .stepper button{width:34px;height:34px;font-size:1.2rem}.pick.qty:not(.mini) .stepper output{min-width:1.2rem}.pick.qty:not(.mini) .pk-p{min-height:34px}}
+@media (max-width:380px){.pick.qty:not(.mini){--pmw:136px}.pick.qty:not(.mini) .pm{width:136px;height:136px}.pick.qty:not(.mini) .stepper{gap:.3rem}.pick.qty:not(.mini) .stepper button{width:30px;height:30px;font-size:1.05rem}.pick.qty:not(.mini) .stepper output{min-width:1.2rem}.pick.qty:not(.mini) .pk-p{min-height:30px}}
 @media (max-width:370px){.pick.qty:not(.mini){--pmw:122px}.pick.qty:not(.mini) .pm{width:122px;height:122px}}
 @media (max-width:340px){.pick.qty:not(.mini) .pm{grid-row:1 / span 3}.pick.qty:not(.mini){grid-template-rows:1fr auto auto}.pick.qty:not(.mini) .pk-p{grid-row:2;min-height:0;align-self:end}.pick.qty:not(.mini) .stepper{grid-row:3;justify-self:start}}
 .pick{position:relative}
@@ -261,7 +261,7 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pgroup .pick.mini:has(output:not(:empty)){background:transparent}
 .pgroup .pick.mini .pk-t{flex:1;padding:0}.pgroup .pick.mini .pk-t b{font-size:.85rem;font-weight:600}.pgroup .pick.mini .pk-p{position:static;flex:none;font-size:.85rem}
 .pgroup .pick.mini .stepper{position:static;grid-column:auto;grid-row:auto}
-.pgroup .pick.mini .stepper button{width:32px;height:32px;font-size:1.1rem}
+.pgroup .pick.mini .stepper button{width:29px;height:29px;font-size:1rem}
 @media (max-width:380px){.pk-t b .wp{display:none}}
 @media (max-width:480px){.pgroup{--pmw:112px;grid-template-columns:var(--pmw) minmax(0,1fr);align-items:start;gap:.6rem .7rem;padding:.7rem}.pgroup .pm{width:var(--pmw);height:auto;min-height:var(--pmw);align-self:stretch}
 .pgroup .pm::after{width:22px;height:22px;font-size:12px;inset-block-end:4px;inset-inline-start:4px}
@@ -270,9 +270,9 @@ a.kit .kit-body h3::after{content:"\2190";display:inline-block;margin-inline-sta
 .pgroup .pick.mini .pk-t{grid-column:1;grid-row:1}.pgroup .pick.mini .pk-t b{font-size:.76rem}
 .pgroup .pick.mini .pk-p{grid-column:1;grid-row:2;font-size:.74rem}
 .pgroup .pick.mini .stepper{grid-column:2;grid-row:1 / span 2;gap:.25rem}
-.pgroup .pick.mini .stepper button{width:28px;height:28px;font-size:1rem;padding:0}.pgroup .pick.mini .stepper output{min-width:1.1rem}}
+.pgroup .pick.mini .stepper button{width:26px;height:26px;font-size:.95rem;padding:0}.pgroup .pick.mini .stepper output{min-width:1.1rem}}
 .pick:has(input[type=checkbox]) .pk-t{padding-inline-end:38px}
-@media (max-width:480px){.pick .stepper button{width:36px;height:36px}.pick .stepper{gap:.35rem}}
+@media (max-width:480px){.pick .stepper button{width:32px;height:32px}.pick .stepper{gap:.35rem}}
 .opts{overflow:hidden}
 .opt-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .opt{flex:0 0 88%;scroll-snap-align:start;display:flex;flex-direction:column;border-inline-end:1px solid var(--line)}
