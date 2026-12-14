@@ -833,7 +833,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 <script>
 (function(){
   function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
-  var names={fairies:'פיות יער',princess:'נסיכות ואבירים',unicorn:'חד קרן',stitch:"סטיץ'",kpop:'קייפופ'};
+  var names={fairies:'פיות יער',princess:'נסיכות ואבירים',unicorn:'חד קרן',stitch:"סטיץ'",kpop:'קייפופ',charms:"צ'ארם בר"};
   var last='';
   function view(){var h=(location.hash||'').replace('#','');if(!names[h]||h===last)return;last=h;ev('kit_view',{kit_id:h,kit_name:names[h]})}
   addEventListener('hashchange',function(){var h=(location.hash||'').replace('#','');if(!names[h])last='';view()});view();
