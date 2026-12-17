@@ -370,7 +370,11 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 .stepper{border-radius:999px!important}
 /* item page (pilot: wings) */
 .item-pg{align-items:start}
-.item-info h1{margin-top:.3rem}
+.item-info .item-name{font:500 1.1rem var(--body);letter-spacing:.05em;margin:0}
+.crumbs{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;width:100%;background:var(--bg);box-shadow:0 1px 0 rgba(90,34,51,.08);padding-block:.8rem;font:500 .88rem var(--body);color:var(--muted)}
+.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.crumbs>*+*::before{content:"\2039";margin-inline-end:.5rem;color:var(--muted)}
+.crumbs [aria-current]{color:var(--fg)}
 .item-price{font:600 1.5rem var(--display);color:var(--accent);margin-top:.4rem}
 .item-info h2{font-size:1.05rem;margin-top:1.4rem}
 .item-dummy{margin-top:.8rem;color:var(--muted);font-size:.95rem}
@@ -780,7 +784,7 @@ b,strong{font-weight:500}
 </div>
 
 <div class="view" id="v-item-wings">
-  <a class="back" href="#fairies">→ חזרה לערכת פיות יער</a>
+  <nav class="crumbs" aria-label="נתיב"><a href="#kits">כל הערכות</a><a href="#fairies">ערכת פיות יער</a><span aria-current="page">כנפיים</span></nav>
   <section class="kit-hero item-pg">
     <div class="car">
       <div class="car-track">
@@ -793,8 +797,7 @@ b,strong{font-weight:500}
       <div class="car-dots"><button type="button" aria-label="תמונה 1" class="on"></button><button type="button" aria-label="תמונה 2"></button><button type="button" aria-label="תמונה 3"></button></div>
     </div>
     <div class="item-info">
-      <p class="eyebrow">ערכת פיות יער · ערכות יצירה</p>
-      <h1>כנפיים</h1>
+      <h1 class="item-name">כנפיים</h1>
       <p class="item-price">₪25</p>
       <p class="lead">כנפיים שקופות לקישוט. כולל קישוטים וחומרי יצירה.</p>
       <p class="item-dummy">טקסט דמה: לורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית. סד דו אייוסמוד טמפור אינקידידונט אוט לבורה. הטקסט יוחלף בתיאור האמיתי של הפריט.</p>
