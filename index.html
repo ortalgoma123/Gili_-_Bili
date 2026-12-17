@@ -368,6 +368,11 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 .view .pgroup .pick.mini{border-top-color:transparent!important}
 .hero-logo{border-radius:50%!important}
 .stepper{border-radius:999px!important}
+.stepper button,.pick .stepper button,.pick.qty:not(.mini) .stepper button{width:30px;height:26px;font-size:1rem}
+.stepper output{min-width:1.6rem;font-size:.82rem}
+.pgroup .pick.mini .stepper button{width:26px;height:24px;font-size:.9rem}
+.pgroup .pick.mini .stepper output{min-width:1.3rem;font-size:.78rem}
+.pick .stepper,.pick.qty:not(.mini) .stepper{gap:0!important}
 .car-nav,#lb .car-nav{border-radius:50%!important;width:40px;height:40px;border:2px solid #54545d;background:rgba(255,255,255,.28);box-shadow:none;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
 .car-nav::before,.car-prev::before,.car-next::before{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;border:solid #54545d;border-width:0 0 2px 2px;font-size:0;border-radius:0!important;box-sizing:border-box}
 .chips button{border-radius:2px!important}
