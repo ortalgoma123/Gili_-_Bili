@@ -383,6 +383,7 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 .item-facts{margin:.5rem 0 0;color:var(--muted);font-size:.95rem}
 .item-facts div{display:flex;gap:.6rem;padding:.35rem 0;border-bottom:1px solid var(--line)}
 .item-facts dt{min-width:6.5rem;color:var(--fg)}.item-facts dd{margin:0}
+.item-msg{margin-top:.8rem;font-size:.9rem}.item-msg a{color:var(--muted)}
 .item-buy{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:.9rem;margin-top:1.6rem}
 .stepper button,.pick .stepper button,.pick.qty:not(.mini) .stepper button{width:30px;height:26px;font-size:1rem}
 .stepper output{min-width:1.6rem;font-size:.82rem}
@@ -811,6 +812,7 @@ b,strong{font-weight:500}
         <span class="stepper"><button type="button" data-ds="-1" aria-label="פחות">−</button><output>1</output><button type="button" data-ds="1" aria-label="יותר">+</button></span>
         <button type="button" class="btn btn-primary item-add">הוסיפי לערכה</button>
       </div>
+      <p class="item-msg" hidden><a href="#fairies">לצפייה בערכה שלך ←</a></p>
     </div>
   </section>
 </div>
@@ -843,7 +845,9 @@ b,strong{font-weight:500}
     v.querySelector('.item-add').addEventListener('click',function(){
       var p=document.querySelector('#v-fairies .pick[data-page="fairies/wings"]'),plus=p&&p.querySelector('button[data-d="1"]'),n=+o.textContent;
       if(plus)for(var i=0;i<n;i++)plus.click();
-      o.textContent='1';location.hash='fairies';
+      o.textContent='1';
+      var bt=v.querySelector('.item-add'),ms=v.querySelector('.item-msg');bt.textContent='נוסף לערכה ✓';ms.hidden=false;
+      clearTimeout(bt._t);bt._t=setTimeout(function(){bt.textContent='הוסיפי לערכה'},2200);
     });
   })();
   var sx=0,sy=0,sd=0,sa=0;
