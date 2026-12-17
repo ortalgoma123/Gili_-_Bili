@@ -538,7 +538,7 @@ b,strong{font-weight:500}
     <div class="sec-head"><h2>הרכיבי את הערכה</h2></div>
     <div class="builder">
       <p class="grp"><b>ערכת יצירה לכל ילדה</b></p>
-      <div class="pick qty" data-name="ערכות יצירה: תיק פטרייה" data-price="22">
+      <div class="pick qty" data-page="fairies/mushroom" data-name="ערכות יצירה: תיק פטרייה" data-price="22">
         <span class="pm" data-detail="תיק פטריה ומטה קסמים לקישוט. כולל קישוטים וחומרי יצירה." style="background-image:url(assets/craft-mushroom2.jpg)"></span>
         <span class="pk-t"><b>תיק פטרייה</b><small>תיק פטריה ומטה קסמים לקישוט.<br>כולל קישוטים וחומרי יצירה.</small></span><span class="pk-p">₪22</span>
         <span class="stepper"><button type="button" data-d="-1" aria-label="פחות">−</button><output>0</output><button type="button" data-d="1" aria-label="יותר">+</button></span></div>
@@ -785,7 +785,7 @@ b,strong{font-weight:500}
   </section>
 </div>
 
-<div class="view" id="v-item-wings">
+<div class="view" id="v-item-wings" data-page="fairies/wings">
   <nav class="crumbs" aria-label="נתיב"><a href="#kits">כל הערכות</a><a href="#fairies">ערכת פיות יער</a><span aria-current="page">כנפיים</span></nav>
   <section class="kit-hero item-pg">
     <div class="car">
@@ -817,13 +817,45 @@ b,strong{font-weight:500}
   </section>
 </div>
 
+<div class="view" id="v-item-mushroom" data-page="fairies/mushroom">
+  <nav class="crumbs" aria-label="נתיב"><a href="#kits">כל הערכות</a><a href="#fairies">ערכת פיות יער</a><span aria-current="page">תיק פטרייה</span></nav>
+  <section class="kit-hero item-pg">
+    <div class="car">
+      <div class="car-track">
+        <img src="assets/mushroom-flatlay.jpg" alt="ערכת תיק פטרייה: תיקי פטרייה מבד לבד ושרוך, מדבקות יהלומים ומטה כוכב מעץ" style="object-position:center 70%">
+        <img src="assets/mushroom-decorating.jpg" alt="ילדה מקשטת תיק פטרייה בדבק נצנצים ובמדבקות על שולחן נמוך בדשא" loading="lazy" style="object-position:center 62%">
+        <img src="assets/mushroom-wearing.jpg" alt="ילדה עם תיק הפטרייה המוכן על הכתף" loading="lazy" style="object-position:center 70%">
+      </div>
+      <button class="car-nav car-prev" type="button" aria-label="הקודם"></button>
+      <button class="car-nav car-next" type="button" aria-label="הבא"></button>
+      <div class="car-dots"><button type="button" aria-label="תמונה 1" class="on"></button><button type="button" aria-label="תמונה 2"></button><button type="button" aria-label="תמונה 3"></button></div>
+    </div>
+    <div class="item-info">
+      <h1 class="item-name">תיק פטרייה</h1>
+      <p class="item-price">₪22</p>
+      <p class="lead">תיק פטריה ומטה קסמים לקישוט.<br>כולל קישוטים וחומרי יצירה.</p>
+      <p class="item-desc">טקסט דמה: תיאור התיק יופיע כאן.<br>טקסט דמה: חומרים ושיטת העבודה.</p>
+      <h2>מה כלול</h2>
+      <ul class="item-list"><li>טקסט דמה: תיק פטרייה לקישוט</li><li>טקסט דמה: מטה קסמים</li><li>טקסט דמה: חומרי יצירה</li></ul>
+      <p class="item-note">הכמויות משתנות בהתאם למספר היחידות שהוזמנו.</p>
+      <h2>פרטים</h2>
+      <dl class="item-facts"><div><dt>גיל מומלץ</dt><dd>טקסט דמה</dd></div><div><dt>זמן יצירה</dt><dd>טקסט דמה</dd></div><div><dt>גודל</dt><dd>טקסט דמה</dd></div></dl>
+      <div class="item-buy">
+        <span class="stepper"><button type="button" data-ds="-1" aria-label="פחות">−</button><output>1</output><button type="button" data-ds="1" aria-label="יותר">+</button></span>
+        <button type="button" class="btn btn-primary item-add">הוסיפי לערכה</button>
+      </div>
+      <p class="item-msg" hidden><a href="#fairies">לצפייה בערכה שלך ←</a></p>
+    </div>
+  </section>
+</div>
+
 <div id="lb" hidden role="dialog" aria-modal="true" aria-label="תצוגה מוגדלת"><div id="lbw"><button type="button" aria-label="סגירה">×</button><div id="lbc"></div></div></div>
 </div>
 
 <script>
 (function(){
   var savedY=null,retKit=null;
-  var views={home:'v-home','fairies/wings':'v-item-wings',fairies:'v-fairies',princess:'v-princess',kpop:'v-kpop',unicorn:'v-unicorn',stitch:'v-stitch',charms:'v-charms'};
+  var views={home:'v-home','fairies/wings':'v-item-wings','fairies/mushroom':'v-item-mushroom',fairies:'v-fairies',princess:'v-princess',kpop:'v-kpop',unicorn:'v-unicorn',stitch:'v-stitch',charms:'v-charms'};
   var anchors={kits:1,how:1,faq:1,contact:1};
   function show(){
     var h=(location.hash||'').replace('#','');
@@ -838,18 +870,17 @@ b,strong{font-weight:500}
   addEventListener('hashchange',function(){var n=(location.hash||'').replace('#','');if(isKit(n)&&!isKit(curH))fromHome=true;else if(!isKit(n))fromHome=false;curH=n});
   function goBack(){if(curH.indexOf('/')>-1){location.hash=curH.split('/')[0];return}if(fromHome){fromHome=false;history.back()}else{location.hash='kits'}}
   document.querySelectorAll('.back').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();goBack()})});
-  (function(){
-    var v=document.getElementById('v-item-wings');if(!v)return;
-    var o=v.querySelector('.item-buy output');
+  document.querySelectorAll('.view[data-page]').forEach(function(v){
+    var o=v.querySelector('.item-buy output'),page=v.dataset.page,kit=page.split('/')[0];
     v.querySelectorAll('.item-buy .stepper button').forEach(function(b){b.addEventListener('click',function(){o.textContent=Math.max(1,Math.min(40,+o.textContent+(+b.dataset.ds)))})});
     v.querySelector('.item-add').addEventListener('click',function(){
-      var p=document.querySelector('#v-fairies .pick[data-page="fairies/wings"]'),plus=p&&p.querySelector('button[data-d="1"]'),n=+o.textContent;
-      if(plus)for(var i=0;i<n;i++)plus.click();
+      var p=document.querySelector('#v-'+kit+' .pick[data-page="'+page+'"]'),plus=p&&p.querySelector('button[data-d="1"]'),n=+o.textContent;
+      if(plus)for(var k=0;k<n;k++)plus.click();
       o.textContent='1';
       var bt=v.querySelector('.item-add'),ms=v.querySelector('.item-msg');bt.textContent='נוסף לערכה ✓';ms.hidden=false;
       clearTimeout(bt._t);bt._t=setTimeout(function(){bt.textContent='הוסיפי לערכה'},2200);
     });
-  })();
+  });
   var sx=0,sy=0,sd=0,sa=0;
   document.addEventListener('touchstart',function(e){sd=0;if(!isKit(curH)||e.touches.length!==1||!document.getElementById('lb').hidden)return;var tg=e.target.closest?e.target:null;if(tg&&tg.closest('input,.stepper'))return;var t=e.touches[0];if(tg&&tg.closest('.car-track,.gcar-track')&&t.clientX>=44&&t.clientX<=innerWidth-44)return;sx=t.clientX;sy=t.clientY;sa=Date.now();sd=1},{passive:true});
   document.addEventListener('touchcancel',function(){sd=0},{passive:true});
