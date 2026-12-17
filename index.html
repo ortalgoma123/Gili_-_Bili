@@ -370,6 +370,10 @@ body:has(.view.on:not(#v-home)) .back::before{content:"";position:absolute;inset
 .car-nav,#lb .car-nav{border-radius:50%!important;width:40px;height:40px;border:2px solid #54545d;background:rgba(255,255,255,.28);box-shadow:none;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
 .car-nav::before,.car-prev::before,.car-next::before{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;border:solid #54545d;border-width:0 0 2px 2px;font-size:0;border-radius:0!important;box-sizing:border-box}
 .chips button{border-radius:2px!important}
+#lbw>button{top:-52px;width:40px;height:40px;border-radius:50%!important;border:2px solid #fff;background:transparent;color:#fff;font-size:0;padding:0}
+#lbw>button::before,#lbw>button::after{content:"";position:absolute;top:50%;left:50%;width:15px;height:2px;background:#fff;border-radius:0!important}
+#lbw>button::before{transform:translate(-50%,-50%) rotate(45deg)}
+#lbw>button::after{transform:translate(-50%,-50%) rotate(-45deg)}
 .car-prev::before{transform:translate(calc(-50% + 2px),-50%) rotate(45deg)}
 .car-next::before{transform:translate(calc(-50% - 2px),-50%) rotate(-135deg)}
 .ig,.hero-media .ig,.bar .ig{border-radius:50%!important}
